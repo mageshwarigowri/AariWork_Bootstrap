@@ -1,0 +1,494 @@
+/* ===== Brand Colors ===== */
+:root {
+    --brand-purple: #6b07af;
+    --brand-light: #EDF0F2;
+    --brand-bg: #FFEDDE;
+    --brand-dark: #2A1863;
+}
+
+/* ===== Base ===== */
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+}
+
+/* ===== Site Header ===== */
+.site-header-bar {
+    padding: 16px 0;
+    border-bottom: 1px solid #f0e6f8;
+}
+.site-logo-img {
+    width: 200px;
+}
+.header-contact-text {
+    font-size: 1.1rem;
+    color: var(--brand-purple);
+    margin-bottom: 0;
+}
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+/* ===== Navbar ===== */
+.navbar-brand img {
+    width: 120px;
+}
+.main-navbar {
+    background-color: var(--brand-purple) !important;
+}
+.main-navbar .nav-link {
+    color: #fff !important;
+    font-family: 'Marcellus', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 6px;
+    margin: 0 6px;
+}
+.main-navbar .nav-link::after {
+    content: '';
+    width: 100%;
+    height: 3px;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+    background-color: white;
+    transition: transform 0.2s ease-in-out;
+    transform: scaleX(0);
+}
+.main-navbar .nav-link:hover::after {
+    transform: scaleX(1);
+}
+.main-navbar .navbar-toggler {
+    border-color: #fff;
+}
+.main-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+.btn-auth {
+    background-color: var(--brand-light);
+    color: var(--brand-purple) !important;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: 600;
+    border: none;
+    font-size: 0.95rem;
+}
+.btn-auth:hover {
+    background-color: #dce3e8;
+}
+
+/* ===== Home Gallery Strip ===== */
+.gallery-photo-item {
+    height: 44vh;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.gallery-photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.gallery-photo-item img:hover {
+    transform: scale(1.08);
+}
+
+/* ===== Intro / Classes Section ===== */
+.section-heading {
+    font-family: 'Solway', serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 500;
+}
+.section-body-text {
+    font-family: 'Solway', serif;
+    font-size: 1.1rem;
+    margin-top: 24px;
+    line-height: 1.8;
+}
+.overlay-image-wrapper {
+    position: relative;
+    height: 420px;
+}
+.overlay-img-back {
+    width: 260px;
+    height: 290px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 5px solid var(--brand-purple);
+    border-radius: 14px;
+    object-fit: cover;
+}
+.overlay-img-front {
+    width: 260px;
+    height: 290px;
+    position: absolute;
+    top: 140px;
+    left: 140px;
+    border: 5px solid var(--brand-purple);
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+/* ===== Classes List ===== */
+.classes-list {
+    font-family: 'Solway', serif;
+    font-size: 1.15rem;
+    margin-top: 24px;
+    line-height: 2;
+}
+.btn-contact-us {
+    background-color: var(--brand-light);
+    color: var(--brand-purple);
+    font-family: 'Solway', serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 20px;
+    padding: 10px 28px;
+    border: none;
+    margin-top: 16px;
+}
+.btn-contact-us:hover {
+    background-color: #dce3e8;
+    color: var(--brand-purple);
+}
+
+/* ===== Feature Cards ===== */
+.feature-cards-section {
+    padding: 60px 0 40px;
+}
+.feature-cards-section > .section-heading {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+.feature-cards-section > .section-body-text {
+    text-indent: 60px;
+}
+.feature-card-item {
+    border: 1px solid #ccc;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    padding: 16px;
+    text-align: center;
+    transition: background-color 0.2s;
+    height: 100%;
+}
+.feature-card-item:hover {
+    background-color: rgb(143, 132, 132);
+    color: white;
+}
+.feature-card-item h3 {
+    font-family: 'Solway', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.feature-card-item p {
+    font-family: 'Solway', serif;
+    font-size: 1rem;
+    font-weight: 300;
+    text-align: left;
+}
+.feature-card-item img {
+    width: 100%;
+    max-width: 200px;
+    margin-top: -20px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    background-color: var(--brand-purple);
+    color: white;
+    padding: 48px 32px 32px;
+    margin-top: 60px;
+}
+.site-footer img.footer-logo {
+    width: 160px;
+    margin-bottom: 16px;
+}
+.site-footer p,
+.site-footer .footer-contact-text {
+    font-family: 'Solway', serif;
+    font-size: 1rem;
+}
+.site-footer h3 {
+    font-family: 'Solway', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+.footer-contact-text {
+    display: block;
+    margin-bottom: 8px;
+}
+.footer-icon {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+/* ===== About Page ===== */
+.about-vision-block,
+.about-mission-block {
+    margin-top: 48px;
+    font-family: 'Solway', serif;
+}
+.about-vision-block h1,
+.about-mission-block h1 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.about-vision-block h3,
+.about-mission-block h3 {
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    font-weight: 400;
+    border: 2px solid var(--brand-purple);
+    padding: 32px;
+    border-radius: 8px;
+}
+.about-cta-block {
+    background-color: var(--brand-bg);
+    padding: 48px 32px;
+    margin-top: 48px;
+    border-radius: 12px;
+}
+.about-cta-block h1 {
+    font-family: 'Solway', serif;
+    font-weight: 400;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+}
+.btn-join-now {
+    background-color: var(--brand-purple);
+    color: white;
+    font-family: 'Solway', serif;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    padding: 12px 32px;
+    border: 1px solid var(--brand-purple);
+}
+.btn-join-now:hover {
+    background-color: #530887;
+    color: white;
+}
+
+/* ===== Contact Page ===== */
+.contact-info-card {
+    background-color: var(--brand-bg);
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: center;
+}
+.contact-info-card h1 {
+    font-family: 'Solway', serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--brand-purple);
+}
+.contact-info-card h3 {
+    font-family: 'Solway', serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+.contact-icon-large {
+    font-size: 2.5rem;
+    color: var(--brand-purple);
+    margin: 12px 0;
+}
+.contact-form-section {
+    margin-top: 48px;
+}
+.contact-form-section label h3 {
+    font-family: 'Solway', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+.contact-side-image img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    max-height: 460px;
+}
+.btn-send-message {
+    background-color: var(--brand-purple);
+    color: white;
+    font-family: 'Solway', serif;
+    font-size: 1rem;
+    border-radius: 8px;
+    padding: 10px 28px;
+    border: none;
+    margin-top: 8px;
+}
+.btn-send-message:hover {
+    background-color: #530887;
+    color: white;
+}
+
+/* ===== Course Details Page ===== */
+.course-block {
+    font-family: 'Solway', serif;
+    border-radius: 12px;
+    padding: 32px;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height:100%;
+}
+.row h1 {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 500;
+    color: var(--brand-dark);
+}
+.course-block h3 {
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+.course-block ul {
+    font-size: 1.05rem;
+    line-height: 2;
+}
+.btn-course-join {
+    background-color: var(--brand-purple);
+    color: white;
+    font-family: 'Solway', serif;
+    font-size: 1rem;
+    border-radius: 8px;
+    padding: 10px 28px;
+    border: none;
+    margin-top: 12px;
+    display: block;       
+    width: fit-content;   
+    margin-left: auto;    
+    margin-right: auto;   
+}
+.btn-course-join:hover {
+    background-color: #530887;
+    color: white;
+}
+
+/* ===== Gallery Pages (ourWork / ourStudentWork) ===== */
+.gallery-page-header {
+    background-color: var(--brand-bg);
+    padding: 40px 24px;
+    margin-top: 32px;
+    border-radius: 8px;
+    text-align: center;
+}
+.gallery-page-header h1 {
+    font-family: 'Solway', serif;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight: 500;
+    color: var(--brand-dark);
+}
+.gallery-page-header h3 {
+    font-family: 'Solway', serif;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: #444;
+    max-width: 700px;
+    margin: 12px auto 0;
+}
+.gallery-grid-item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.gallery-grid-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+.gallery-grid-item img:hover {
+    transform: scale(1.06);
+}
+
+/* ===== Login / Register Page ===== */
+.auth-page-section {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 16px;
+}
+.auth-form-container {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 36px;
+    border: 2px solid var(--brand-purple);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 6px 24px rgba(107,7,175,0.08);
+}
+.auth-form-container label h3 {
+    font-family: 'Solway', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+.auth-text-input {
+    width: 100%;
+    border: 2px solid var(--brand-purple);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-family: 'Solway', serif;
+    font-size: 1rem;
+    outline: none;
+}
+.auth-text-input:focus {
+    border-color: #530887;
+    box-shadow: 0 0 0 3px rgba(107,7,175,0.15);
+}
+.auth-checkbox {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    accent-color: var(--brand-purple);
+}
+.auth-submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--brand-light);
+    color: var(--brand-purple);
+    font-family: 'Solway', serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    border: 1px solid var(--brand-light);
+    margin-top: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.auth-submit-btn:hover {
+    background-color: #dce3e8;
+}
+.auth-form-container h4 {
+    font-family: 'Solway', serif;
+    font-weight: 400;
+    font-size: 1rem;
+    margin-top: 16px;
+    text-align: center;
+}
+.auth-form-container h4 a {
+    color: var(--brand-purple);
+    font-weight: 600;
+}
+.auth-remember {
+    font-family: 'Solway', serif;
+    font-size: 0.95rem;
+    color: #8b8484;
+    display: flex;
+    align-items: center;
+}
